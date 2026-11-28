@@ -5,3 +5,4 @@ hf/renders/
 hf/.hyperframes/
 hf/node_modules/
 ref/
+.claude/settings.local.json
