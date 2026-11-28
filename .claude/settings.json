@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Breakcold__inbox_conversations_compose"
+    ]
+  }
+}
